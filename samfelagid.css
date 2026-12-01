@@ -1,0 +1,210 @@
+@keyframes gradient {
+    0% {
+        background-position: 0% 33%;
+    }
+    50% {
+        background-position: 33% 66%;
+    }
+    100% {
+        background-position: 66% 100%;
+    }
+}
+
+button {
+  font-family: 'Courier New', Courier, monospace;
+  box-shadow: 0 0 5px rgb(209, 218, 189),
+  0 0 25px rgb(209, 218, 189);
+  background-color: rgb(209, 218, 189);
+  margin: 2%;
+  padding: 9px 22px;
+  border-radius: 7px;
+}
+button:hover {
+  box-shadow: 0 0 5px rgb(255, 224, 180),
+  0 0 100px rgb(255, 224, 180), 0 0 150px rgb(255, 224, 180),
+  0 0 200px rgb(255, 224, 180), 0 0 300px rgb(255, 224, 180);
+  background-color: rgb(255, 224, 180);
+}
+
+
+
+/*
+.container {
+  width: auto;
+  position:fixed;
+  transform: translate(-50%, -50%);
+  top: 50%;
+  left: 50%;
+  overflow: hidden;
+  border: 15px solid #ffffff;
+  border-radius: 8px;
+  box-shadow: 10px 25px 30px rgba(30, 30, 200, 0.3);
+  float:left;
+  max-width: 50%;
+}
+.wrapper {
+  width: 60%;
+  display: flex;
+  animation: slide 8s infinite;
+  float: left;
+}
+img {
+  object-fit: scale-down;
+  max-height:300px
+}
+@keyframes slide {
+  0% {
+    transform: translateX(0);
+  }
+  33% {
+    transform: translateX(0);
+  }
+  38% {
+    transform: translateX(-100%);
+  }
+  66% {
+    transform: translateX(-100%);
+  }
+  71% {
+    transform: translateX(-200%);
+  }
+  100% {
+    transform: translateX(-200%);
+  }
+} /* 0% 33% 38% 66% 71% 100% */
+
+
+
+@font-face {
+  font-family: font2; /* nafnið sem eg gef fontinu */
+  src: url(font2.ttf); /* url of the font */
+}
+
+
+#punktar {
+  max-height: 600px;
+  float: left;
+  position: absolute;
+  margin-left: 5px;
+}
+
+#titill {
+  font-family: font2;
+  text-align: center;
+  color: rgb(65, 111, 176);
+  float: none;
+  margin-left: 38%;
+  margin-right: 38%;
+  font-weight: bold;
+}
+
+
+
+
+#div_2 {
+  border: 5px outset rgb(192, 201, 173);
+  text-align: left;
+  border-radius: 15px;
+  max-width: 57%;
+  background-color: rgb(192, 206, 159);
+  float: left;
+  margin-left: 160px;
+  margin-top: 20px;
+  line-height: 1.7;
+  position: relative;
+  font-family: 'Courier New', Courier, monospace;
+}
+#p2 {
+  margin: 15px;
+}
+
+
+#freebies {
+  max-width: 300px;
+  border-radius: 15px;
+  position: relative;
+  margin-right: 100px;
+  float: right;
+  margin-top: 70px;
+}
+
+#lightsticks {
+  max-width: 300px;
+  border-radius: 15px;
+  position: relative;
+  margin-right: 100px;
+  float: right;
+  margin-top: 70px;
+}
+
+#concert {
+  max-width: 475px;
+  border-radius: 15px;
+  position: relative;
+  margin-left: 100px;
+  float: left;
+  margin-top: 93px;
+}
+
+#div_1 {
+  border: 5px outset rgb(178, 202, 236);
+  text-align: left;
+  border-radius: 15px;
+  max-width: 48%;
+  background-color: rgb(161, 189, 230);
+  float: right;
+  margin-right: 80px;
+  line-height: 1.7;
+  position: relative;
+  font-family: 'Courier New', Courier, monospace;
+  margin-top: 60px;
+}
+#p1 {
+  margin: 15px;
+}
+
+
+#div_3 {
+  border: 5px outset rgb(163, 160, 160);
+  text-align: left;
+  border-radius: 15px;
+  max-width: 38%;
+  background-color: rgb(222, 222, 222);
+  float: left;
+  margin-left: 80px;
+  line-height: 1.7;
+  font-family: 'Courier New', Courier, monospace;
+  margin-top: 130px;
+}
+#p3 {
+  margin: 15px;
+}
+
+#yves {
+  max-width: 300px;
+  border-radius: 15px;
+  position: relative;
+  margin-left: 80px;
+  float: left;
+  margin-top: 70px;
+}
+#enha {
+  max-width: 300px;
+  border-radius: 15px;
+  position: relative;
+  margin-left: 80px;
+  float: left;
+  margin-top: 70px;
+}
+
+
+@font-face {
+  font-family: myFont; /* nafnið sem eg gef fontinu */
+  src: url(pixelfont.ttf); /* url of the font */
+}
+
+.heading {
+  text-align: center;
+  font-family: myFont;
+
+}
